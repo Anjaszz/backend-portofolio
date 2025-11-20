@@ -1,0 +1,23 @@
+{
+  "name": "newsletter-backend",
+  "version": "2.0.0",
+  "description": "Newsletter subscription backend with MongoDB and email campaigns",
+  "main": "server-mongodb.js",
+  "scripts": {
+    "start": "node server-mongodb.js",
+    "dev": "nodemon server-mongodb.js"
+  },
+  "keywords": ["newsletter", "email", "subscription", "mongodb"],
+  "author": "Anjas Rani",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "nodemailer": "^6.9.7",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
